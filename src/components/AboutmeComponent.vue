@@ -12,9 +12,9 @@
             In my free time, I enjoy playing video games and watching movies.
           </p>
           <div class="flex justify-start flex-col sm:flex-row text-center gap-4 w-full">
-            <a :href="cvPdfHref" download="Vid_Richard_Hana_CV.pdf" class="text-primary border-2 border-primary p-2 bg-secondary rounded-md hover:bg-primary hover:text-secondary transition-colors duration-300"> Download CV </a>
+            <a :href="cvPdfHref" download="VidRichardHanaCv" class="text-primary border-2 border-primary p-2 bg-secondary rounded-md hover:bg-primary hover:text-secondary transition-colors duration-300"> Download CV </a>
             <a href="https://www.linkedin.com/in/vid-hana/" target="_blank" class="text-primary border-2 border-primary p-2 bg-secondary rounded-md hover:bg-primary hover:text-secondary transition-colors duration-300">LinkedIn</a>
-            <a href="https://github.com/PompChomp" target="_blank" class="text-primary border-2 border-primary p-2 bg-secondary rounded-md hover:bg-primary hover:text-secondary transition-colors duration-300">GitHub</a>
+            <a href="https://github.com/VidRH" target="_blank" class="text-primary border-2 border-primary p-2 bg-secondary rounded-md hover:bg-primary hover:text-secondary transition-colors duration-300">GitHub</a>
           </div>
         </div>
       </div>
@@ -23,7 +23,7 @@
 
 
 <script setup>
-const cvPdfHref = `${import.meta.env.BASE_URL}Vid_Richard_Hana_CV.pdf`;
+const cvPdfHref = `${import.meta.env.BASE_URL}VidRichardHanaCv.pdf`;
 </script>
 
 

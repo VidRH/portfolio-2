@@ -10,7 +10,7 @@ const cvPdfHref = `${import.meta.env.BASE_URL}Vid_Richard_Hana_CV.pdf`;
     <nav class="grid grid-cols-12 text-primary bg-secondary min-h-15 py-4 border-b-2 border-primary">
       <div class=" col-start-2 2xl:mx-20 inline-flex gap-4">
         <RouterLink to="/" class="hover:text-tertiary duration-300 w-10">Home</RouterLink>
-        <RouterLink to="/work" class="hover:text-tertiary duration-300 w-10">Work </RouterLink>
+        <RouterLink to="/work" class="hover:text-tertiary duration-300 w-10">Works </RouterLink>
         <RouterLink to="/about" class="hover:text-tertiary duration-300 w-10">About</RouterLink>
       </div>
     </nav>
@@ -28,7 +28,7 @@ const cvPdfHref = `${import.meta.env.BASE_URL}Vid_Richard_Hana_CV.pdf`;
         <div class="">
           <div class="flex flex-col">
             <RouterLink to="/" class="hover:text-tertiary hover:underline w-10">Home</RouterLink>
-            <RouterLink to="/work" class="hover:text-tertiary hover:underline w-10">Work </RouterLink>
+            <RouterLink to="/work" class="hover:text-tertiary hover:underline w-10">Works </RouterLink>
             <RouterLink to="/about" class="hover:text-tertiary hover:underline w-10">About</RouterLink>
           </div>
         </div>

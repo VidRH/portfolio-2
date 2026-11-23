@@ -5,19 +5,22 @@
                 <h1 class="text-5xl font-bold text-secondary py-10">Skills</h1>
                 <div class="flex justify-between md:flex-row flex-col gap-10 pb-5">
                     <div>
-                        <h1 class="text-2xl font-bold text-secondary">Programming Languages</h1>
+                        <h1 class="text-2xl font-bold text-secondary">Programming</h1>
                         <ul class="list-disc list-inside text-secondary">
                             <li>JavaScript</li>
-                            <li>Html</li>
-                            <li>Css</li>
+                            <li>Html & css</li>
+                            <li>TailWind Css</li>
+                            <li>TypeScript</li>
+                            <li>PHP</li>
                         </ul>
                     </div>
                     <div>
-                        <h1 class="text-2xl font-bold text-secondary">Creative Skills</h1>
+                        <h1 class="text-2xl font-bold text-secondary">Skills</h1>
                         <ul class="list-disc list-inside text-secondary">
                             <li>Video Editing</li>
                             <li>3D Modeling</li>
                             <li>Graphic Design</li>
+                            <li>Web Design</li>
                         </ul>
                     </div>
                     <div>
@@ -25,8 +28,9 @@
                         <ul class="list-disc list-inside text-secondary">
                             <li>Vue.js</li>
                             <li>Adobe Premiere Pro</li>
-                            <li>Adobe After Effects</li>
-                            <li>Adobe Photoshop</li>
+                            <li>Adobe creative programs</li>
+                            <li>WordPress</li>
+                            <li>DaVinci Resolve</li>
                         </ul>
                     </div>
                 </div>
