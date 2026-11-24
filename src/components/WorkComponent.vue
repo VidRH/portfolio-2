@@ -6,7 +6,7 @@
                     <div class=" text-secondary xl:w-1/2 flex flex-col justify-center px-4 w-full pt-2">                    
                         <h1 class="text-4xl font-bold ">{{ work.name }} - {{ work.type }}</h1>
                         <h1 class="text-lg ">{{ work.time }}</h1>
-                        <a :href="work.link" target="_blank" class="text-lg underline hover:text-primary duration-300">View Project</a>
+                        <RouterLink v-if="work.slug" :to="{ name: 'work-detail', params: { slug: work.slug } }" class="self-start text-lg underline hover:text-primary duration-300">More details</RouterLink>
                         <h1 class="text-xl ">{{ work.longdescription }}</h1>
                     </div>
                     <div class="xl:w-1/2 w-full">

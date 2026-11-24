@@ -8,8 +8,8 @@
                 <h3 class="font-extrabold text-base pb-1 lg:min-h-20 md:min-h-20 md:pb-10 py-2 w-full">{{ work.name }}</h3>
                 <p class="text-sm font-normal pt-0 pb-10 md:pb-17 md:min-h-15 md:w-full ">{{ work.shortdescription }}</p>
                 <p class="text-xs font-light pt-0 pb-1 ">{{ work.time }}</p>
-                <div>
-                  <RouterLink to="/work" class="font-inter  font-bold text-xs bg-secondary  text-primary w-full border-tetriary rounded-sm shadow-xl p-1.5 px-3 hover:bg-primary hover:text-secondary transition-colors duration-300 h-full">See details</RouterLink>
+                <div v-if="work.slug">
+                  <RouterLink :to="{ name: 'work-detail', params: { slug: work.slug } }" class="font-inter  font-bold text-xs bg-secondary  text-primary w-full border-tetriary rounded-sm shadow-xl p-1.5 px-3 hover:bg-primary hover:text-secondary transition-colors duration-300 h-full">See details</RouterLink>
                 </div>
             </div>
         </div>
