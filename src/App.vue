@@ -1,7 +1,7 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
 
-const cvPdfHref = `${import.meta.env.BASE_URL}Vid_Richard_Hana_CV.pdf`;
+const cvPdfHref = `${import.meta.env.BASE_URL}VidRichardHanaCv.pdf`;
 
 </script>
 
@@ -39,10 +39,10 @@ const cvPdfHref = `${import.meta.env.BASE_URL}Vid_Richard_Hana_CV.pdf`;
             <a href="https://www.linkedin.com/in/vid-hana/" target="_blank" class="hover:text-tertiary hover:underline duration-300">LinkedIn</a>
           </div>
           <div>
-            <a :href="cvPdfHref" download="Vid_Richard_Hana_CV.pdf" class="text-primary hover:underline hover:text-tertiary duration-300"> Download CV </a>
+            <a :href="cvPdfHref" download="VidRichardHanaCv.pdf" class="text-primary hover:underline hover:text-tertiary duration-300"> Download CV </a>
           </div>
           <div>
-            <a href="https://github.com/PompChomp" class="text-primary hover:underline hover:text-tertiary duration-300">GitHub</a>
+            <a href="https://github.com/VidRH" class="text-primary hover:underline hover:text-tertiary duration-300">GitHub</a>
           </div>
           <div class="flex gap-4">
             <a href="mailto:vidovid8@gmail.com" class="hover:text-tertiary hover:underline duration-300">Email</a>

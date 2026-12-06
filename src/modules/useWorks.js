@@ -119,9 +119,9 @@ export const useWorks = () => {
             images: [dndsite2, dndsite1],
             tools: ["HTML", "CSS"],
         },
-        {       // vox humana
-            id: 7,
-        }
+        // {       // vox humana
+        //     id: 7,
+        // }
     ]))
 
 
